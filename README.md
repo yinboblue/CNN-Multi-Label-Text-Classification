@@ -1,3 +1,5 @@
+
+
 # Convolutional Neural Networks for Multi-Label Text Classification
 
 This project is my research group project, and it is also a study of TensorFlow, Deep Learning(CNN, RNN, LSTM, etc.).
@@ -10,6 +12,7 @@ The main objective of the project is to solve the multi-label text classificatio
 - Tensorflow 1.0.0 +
 - Numpy
 - Gensim
+- TFlearn
 
 ## Data
 
